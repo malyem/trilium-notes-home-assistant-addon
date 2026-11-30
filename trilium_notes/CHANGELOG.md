@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.6
+
+- Upgrade to Trilium v0.108.0.
+
 ## 1.1.5
 
 - Upgrade to Trilium v0.107.0.
